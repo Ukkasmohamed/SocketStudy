@@ -89,7 +89,7 @@ if ack:
 
 ## Output
 
-<img width="1242" height="242" alt="image" src="https://github.com/user-attachments/assets/316fa1c7-19d7-4ec2-8fcd-caa46cf3b2dc" />
+<img width="1037" height="967" alt="image" src="https://github.com/user-attachments/assets/82975618-838a-4d62-99f5-d640eccfa63b" />
 
 
 ## Result:
